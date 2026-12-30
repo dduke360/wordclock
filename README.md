@@ -31,7 +31,14 @@ with the expected sentences (needs a C++17 compiler).
 
 ## Tested on
 
-Guition ESP32-S3-4848S040 (480 x 480). Other boards are untested.
+**On a real screen:** Guition ESP32-S3-4848S040 (480 x 480) only, with version 0.1.0.
+
+**Simulated only** (the Tessera plugin bench, `tools/preview.py --all`, German and English, lit sun word and all four
+points): 54 screen layouts from 240 x 320 up to 1280 x 800, lying down and standing up, showed no clipped or overlapping
+letters. On large 7 to 10 inch screens the letters are small for the grid, as the screen's text fonts stop there.
+
+Not covered: the Waveshare 4.3, 5 and 7 inch never go into standby, so no screensaver shows on them. The bench could not
+build or photograph the Tab5, Waveshare 4 v4, reTerminal E1001 and reTerminal Sticky.
 
 ## Maintenance
 

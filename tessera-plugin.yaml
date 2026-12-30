@@ -2,7 +2,7 @@
 # The time in words on a grid of letters, German or English, four corner points for the minutes in between, and a sun
 # word while a chosen entity reports surplus. It stands still and repaints only what changed (on_tick).
 id: wordclock
-version: 0.1.0
+version: 0.1.1
 api: "0.29"
 icon: clock-outline
 maintainer: dduke360

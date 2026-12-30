@@ -32,11 +32,12 @@ class ClockSaver : public tessera::Saver {
     inset_ = side * 32 / 800;
     dot_ = std::max(4, side * 14 / 800);
     font_ = Font::BODY;
-    for (Font f : {Font::VALUE, Font::HEADLINE, Font::TITLE, Font::BODY_LARGE})
-      if (ui::line_height(f) <= pitch_ && ui::covers("ÜÖ", f)) {
-        font_ = f;
-        break;
-      }
+    // The roles differ in size from screen to screen: take the tallest one that fits a cell.
+    int tall = 0;
+    for (Font f : {Font::VALUE, Font::HEADLINE, Font::TITLE, Font::BODY_LARGE}) {
+      const int h = ui::line_height(f);
+      if (h <= pitch_ && h > tall && ui::covers("ÜÖ", f)) font_ = f, tall = h;
+    }
 
     pick_colours(c.options["color"] | "warm", c.night && (c.options["night"] | true));
 
