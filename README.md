@@ -52,7 +52,7 @@ build or photograph the Tab5, Waveshare 4 v4, reTerminal E1001 and reTerminal St
 
 ## Maintenance
 
-Best effort, as is. This is a hobby plugin made for one home. Issues are welcome, but I do not promise fixes or updates
+**No warranty, no regular updates.** Best effort, as is. This is a hobby plugin made for one home. Issues are welcome, but I do not promise fixes or updates
 for new Tessera releases. A fork is just as welcome.
 
 ## Auf Deutsch (kurz)
@@ -63,7 +63,7 @@ gedimmt. **SONNE / SUN** leuchtet bei PV-Überschuss: Als Entität der Stufe ein
 Netzeinspeisung) oder einen Schalter, der bei Überschuss an ist; mit `sun.sun` bleibt das Wort aus. Grenze
 einstellbar (Vorgabe 500 W, aus unter 80 % davon).
 
-**Pflege:** Ohne Gewähr, nach bestem Wissen. Ein Hobby-Plugin für ein Zuhause. Issues sind willkommen, aber Fixes oder
+**Pflege:** Keine Gewährleistung und keine regelmäßigen Updates; alles ohne Gewähr, nach bestem Wissen. Ein Hobby-Plugin für ein Zuhause. Issues sind willkommen, aber Fixes oder
 Updates für neue Tessera-Versionen sind nicht zugesagt. Forks sind willkommen.
 
 MIT licence.
