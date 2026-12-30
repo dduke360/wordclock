@@ -1,0 +1,7 @@
+# What tools/preview.py shows (docs/PREVIEW.md, "Screensavers"). The bench's clock gives the time.
+states:
+  sensor.surplus: { state: "1200", attributes: { unit_of_measurement: W } }
+savers:
+  - { saver: clock, name: German, entity: sensor.surplus }
+  - { saver: clock, name: English, entity: sensor.surplus, options: { language: en } }
+  - { saver: clock, name: Green without surplus, entity: sun.sun, options: { color: green, quarter: past }, data: {} }

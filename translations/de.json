@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "name": "Deutsch"
+  },
+  "screen": {},
+  "app": {
+    "name": "Wortuhr",
+    "summary": "Die Uhrzeit in Worten als Bildschirmschoner, deutsch oder englisch, mit vier Minutenpunkten und dem Wort SONNE bei PV-Überschuss.",
+    "saver_name": "Wortuhr",
+    "saver_example": "Buchstabengitter, das die Uhrzeit ausschreibt",
+    "language": "Sprache der Uhr",
+    "language_hint": "Unabhängig von der Sprache des Bildschirms.",
+    "language_de": "Deutsch",
+    "language_en": "English",
+    "quarter": "Viertel (deutsch)",
+    "quarter_hint": "Wie 9:15 und 9:45 heißen. Gilt nur für Deutsch.",
+    "quarter_south": "viertel zehn / dreiviertel zehn",
+    "quarter_past": "viertel nach / viertel vor",
+    "color": "Farbe",
+    "color_hint": "Farbe der leuchtenden Buchstaben.",
+    "color_warm": "Warmweiß",
+    "color_white": "Weiß",
+    "color_amber": "Bernstein",
+    "color_green": "Grün",
+    "color_blue": "Blau",
+    "color_purple": "Violett",
+    "color_accent": "Akzentfarbe",
+    "surplus": "SONNE ab",
+    "surplus_hint": "Ab diesem Überschuss leuchtet SONNE, unter 80 % davon geht es wieder aus. Die Entität der Stufe liefert den Wert (W oder kW); mit sun.sun bleibt das Wort aus.",
+    "night": "Nachts dimmen",
+    "night_hint": "Solange die Nachtstufen gelten, leuchtet die Uhr schwächer."
+  }
+}

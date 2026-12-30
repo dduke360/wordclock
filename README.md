@@ -1,0 +1,52 @@
+# Word clock (Wortuhr)
+
+A screensaver for [Tessera](https://github.com/MaxGramser/homeassistant_espscreen) screens: the time in words on a grid
+of letters, on black.
+
+- **German or English**, chosen in the step's options.
+- German quarters two ways: *viertel zehn / dreiviertel zehn* (southern) or *viertel nach / viertel vor*.
+- Five-minute steps in words, the minutes in between as **four corner points**.
+- Seven colours, built from the screen's theme. Dimmed while the night levels hold.
+- An extra word, **SONNE / SUN**, lights while there is solar surplus (optional).
+
+It stays within the rules of the plugin API: no timer and no animation of its own, only `on_tick` once a second, and
+only the letters that changed are drawn again.
+
+## Set up
+
+1. Add the plugin to a screen in Tessera. The screen builds once.
+2. Open the screen's **Settings** and the **Screensaver** card. Turn on **Show in standby** (and **Auto standby**).
+3. Put **Word clock** into the order of steps. It asks for an entity:
+   - a sensor with the surplus in **W or kW** (for example your grid export), or a `binary_sensor` / `input_boolean`
+     that is on during surplus;
+   - or `sun.sun` if you do not want the sun word.
+4. Choose language, quarters, colour, the surplus limit (default 500 W) and night dimming in the same drawer.
+
+The sun word lights from the limit on and goes out below 80 % of it, so it does not flicker.
+
+## Test
+
+`python3 test/test_times.py` reads the lit letters for every minute of the day in all three variants and compares them
+with the expected sentences (needs a C++17 compiler).
+
+## Tested on
+
+Guition ESP32-S3-4848S040 (480 x 480). Other boards are untested.
+
+## Maintenance
+
+Best effort, as is. This is a hobby plugin made for one home. Issues are welcome, but I do not promise fixes or updates
+for new Tessera releases. A fork is just as welcome.
+
+## Auf Deutsch (kurz)
+
+Die Uhrzeit in Worten als Bildschirmschoner: deutsch oder englisch, "viertel zehn / dreiviertel zehn" oder "viertel
+nach / viertel vor", Fünf-Minuten-Schritte plus vier Eckpunkte für die Minuten dazwischen, sieben Farben, nachts
+gedimmt. **SONNE / SUN** leuchtet bei PV-Überschuss: Als Entität der Stufe einen Sensor in W oder kW wählen (z. B. die
+Netzeinspeisung) oder einen Schalter, der bei Überschuss an ist; mit `sun.sun` bleibt das Wort aus. Grenze
+einstellbar (Vorgabe 500 W, aus unter 80 % davon).
+
+**Pflege:** Ohne Gewähr, nach bestem Wissen. Ein Hobby-Plugin für ein Zuhause. Issues sind willkommen, aber Fixes oder
+Updates für neue Tessera-Versionen sind nicht zugesagt. Forks sind willkommen.
+
+MIT licence.

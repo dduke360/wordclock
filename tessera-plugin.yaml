@@ -1,0 +1,38 @@
+# Word clock: a step of its own in the screensaver's order (docs/FIRMWARE_API.md "A screensaver").
+# The time in words on a grid of letters, German or English, four corner points for the minutes in between, and a sun
+# word while a chosen entity reports surplus. It stands still and repaints only what changed (on_tick).
+id: wordclock
+version: 0.1.0
+api: "0.29"
+icon: clock-outline
+maintainer: dduke360
+license: MIT
+stage: beta
+topics: [time]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 6
+
+savers:
+  # A step of its own needs an entity (plugin_manifest.py). It is the surplus: a sensor in W or kW (grid export), or a
+  # binary_sensor / input_boolean. sun.sun keeps the sun word off.
+  - id: clock
+    name: saver_name
+    icon: clock-outline
+    step: own
+    domains: [sun, sensor, binary_sensor, input_boolean, input_number, number]
+    attributes: [unit_of_measurement]
+    memory: 800
+    example: saver_example
+    options:
+      - { id: language, kind: choice, label: language, hint: language_hint, default: de,
+          choices: [{ value: de, label: language_de }, { value: en, label: language_en }] }
+      - { id: quarter, kind: choice, label: quarter, hint: quarter_hint, default: south,
+          choices: [{ value: south, label: quarter_south }, { value: past, label: quarter_past }] }
+      - { id: color, kind: choice, label: color, hint: color_hint, default: warm,
+          choices: [{ value: warm, label: color_warm }, { value: white, label: color_white }, { value: amber, label: color_amber },
+                    { value: green, label: color_green }, { value: blue, label: color_blue }, { value: purple, label: color_purple },
+                    { value: accent, label: color_accent }] }
+      - { id: surplus, kind: number, min: 50, max: 5000, step: 50, unit: W, default: 500, label: surplus, hint: surplus_hint }
+      - { id: night, kind: toggle, label: night, hint: night_hint, default: true }

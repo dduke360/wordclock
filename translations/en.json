@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "name": "English"
+  },
+  "screen": {},
+  "app": {
+    "name": "Word clock",
+    "summary": "The time in words as a screensaver, in German or English, with four minute points and the word SUN while there is solar surplus.",
+    "saver_name": "Word clock",
+    "saver_example": "A grid of letters that spells the time",
+    "language": "Language of the clock",
+    "language_hint": "Independent of the screen's language.",
+    "language_de": "Deutsch",
+    "language_en": "English",
+    "quarter": "Quarters (German)",
+    "quarter_hint": "How German says 9:15 and 9:45. German only.",
+    "quarter_south": "viertel zehn / dreiviertel zehn",
+    "quarter_past": "viertel nach / viertel vor",
+    "color": "Colour",
+    "color_hint": "Colour of the lit letters.",
+    "color_warm": "Warm white",
+    "color_white": "White",
+    "color_amber": "Amber",
+    "color_green": "Green",
+    "color_blue": "Blue",
+    "color_purple": "Purple",
+    "color_accent": "Accent",
+    "surplus": "SUN from",
+    "surplus_hint": "SUN lights from this surplus on and goes out below 80 % of it. The step's entity gives the value (W or kW); with sun.sun the word stays off.",
+    "night": "Dim at night",
+    "night_hint": "While the night levels hold, the clock shines less."
+  }
+}
