@@ -3,6 +3,12 @@
 A screensaver for [Tessera](https://github.com/MaxGramser/homeassistant_espscreen) screens: the time in words on a grid
 of letters, on black.
 
+| German | English |
+|---|---|
+| ![German: ES IST FÜNF VOR ZWÖLF, four minute points, SONNE](images/german.png) | ![English: IT IS FIVE TO TWELVE, four minute points, SUN](images/english.png) |
+
+*Simulator renders (Tessera plugin bench, 480 x 480), time fixed at 11:59, with surplus.*
+
 - **German or English**, chosen in the step's options.
 - German quarters two ways: *viertel zehn / dreiviertel zehn* (southern) or *viertel nach / viertel vor*.
 - Five-minute steps in words, the minutes in between as **four corner points**.
@@ -39,6 +45,10 @@ letters. On large 7 to 10 inch screens the letters are small for the grid, as th
 
 Not covered: the Waveshare 4.3, 5 and 7 inch never go into standby, so no screensaver shows on them. The bench could not
 build or photograph the Tab5, Waveshare 4 v4, reTerminal E1001 and reTerminal Sticky.
+
+![The word clock simulated on different screen sizes, each labelled with pixels, inches and board](images/sizes.png)
+
+*One example per pixel size and font, German and English mixed. Simulator, not photos.*
 
 ## Maintenance
 
